@@ -38,7 +38,7 @@
       var fixed = document.body.classList.contains('hdr-fixed');
       if (!fixed) {
         var h = (topbar ? topbar.offsetHeight : 0) + hdr.offsetHeight;
-        if (y > h + 120) {
+        if (y >= h) {
           document.documentElement.style.setProperty('--hdr-h', hdr.offsetHeight + 'px');
           document.body.classList.add('hdr-fixed');
         }

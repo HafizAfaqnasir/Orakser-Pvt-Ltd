@@ -149,3 +149,30 @@
   .clients-marquee .logo-tile { height: 96px; flex-basis: 160px; }
   .clients-marquee .logo-tile img { max-height: 70px; }
 }
+
+/* ---------- Hero buttons: no jump on hover ---------- */
+.hero-lead .hero-btn-row .btn,
+.hero-lead .hero-btn-row .btn:hover,
+.hero-lead .hero-btn-row .btn:focus-visible { transform: none !important; translate: none; }
+.hero-lead .hero-btn-row .btn { transition: background .25s, border-color .25s, box-shadow .25s; }
+
+/* ---------- Brands rows: shorter edge fade (no white shadow bands) ---------- */
+.logo-marquee {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 3%, #000 97%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 3%, #000 97%, transparent 100%);
+}
+.logo-track .logo-tile { box-shadow: none; }
+
+/* ---------- Sections alternate navy / white ---------- */
+.sec-dark .hdr-left h2 { color: #fff; }
+.sec-dark .hdr-left h2 em { color: var(--sky); }
+.sec-dark .hdr-left p { color: rgba(255,255,255,0.72); }
+.sec-dark .eyebrow { color: var(--sky); }
+.sec-dark .eyebrow::before { background: var(--sky); }
+.sec-dark .btn-outline-navy { color: #fff; border-color: rgba(255,255,255,0.7); }
+.sec-dark .btn-outline-navy:hover { background: #fff; color: var(--navy); border-color: #fff; }
+.sec-dark .team-lead { box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 24px 50px rgba(0,0,0,0.3); }
+.sec-dark .member-card, .sec-dark .svc-card, .sec-dark .testimonial-card { border-color: transparent; }
+.sec-dark .t-arrow { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.3); color: #fff; }
+.sec-dark .t-arrow:hover { background: var(--gold); border-color: var(--gold); }
+.sec-dark .t-slide { border-color: transparent; }
